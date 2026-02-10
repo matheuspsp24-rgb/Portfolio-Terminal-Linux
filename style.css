@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+  font-family: "Fira Code", "JetBrains Mono", monospace;
+}
+
+body {
+  margin: 0;
+  background-color: #0b0b0b;
+  color: #eaeaea;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.terminal {
+  width: 90%;
+  max-width: 900px;
+  height: 90vh;
+  padding: 16px;
+  background-color: #0b0b0b;
+  border-radius: 6px;
+  overflow-y: auto;
+}
+
+.prompt {
+  color: #4caf50;
+  margin-right: 6px;
+}
+
+.cmd {
+  color: #64b5f6;
+}
+
+.input-line {
+  display: flex;
+  align-items: center;
+}
+
+input {
+  background: transparent;
+  border: none;
+  color: #eaeaea;
+  outline: none;
+  flex: 1;
+  font-size: 16px;
+}
+
+a {
+  color: #64b5f6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+input::after {
+  content: "|";
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
